@@ -56,7 +56,7 @@ web-development-practicals/
 
 1. Clone or download this repository:
    ```bash
-   git clone https://github.com/<your-username>/web-development-practicals.git
+   git clone https://github.com/SHUBHAMKUMAR/Web-Development---Practical-Lab-Record.git
    ```
 2. Open the folder in **VS Code**.
 3. Open any practical folder (e.g., `practical-1`, `portfolio`).
